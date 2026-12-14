@@ -9,5 +9,5 @@ After finishing a meaningful change in this repo, commit and push to `origin/mai
 
 - Never commit `.env` or secrets
 - Author must remain the human git identity (not Cursor)
-- If `.git/config` / `origin` is missing, restore `https://github.com/amirshahzadhashmi7145/ops-agent.git` then push
+- If `.git/config` / `origin` is missing, restore the `origin` remote (ask the owner for the repository's address; it is not kept in these files) then push
 - Skip empty commits; push only when there is something to ship
